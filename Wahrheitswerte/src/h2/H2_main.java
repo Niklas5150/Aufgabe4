@@ -1,0 +1,28 @@
+package h2;
+
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class H2_main {
+    public static void main(String[] args) {
+
+        boolean x, y, a, b, c;
+        int input = 10;
+
+        x = (input == 10 || input == 11);
+
+        y = (input == 11 || input ==1);
+
+        a = x && y;
+
+        b = x || (x != y);
+
+        c = !(x && y);
+
+        System.out.println("Input: " + input);
+        System.out.println("x = " + x);
+        System.out.println("y = " + y);
+        System.out.println("a = " + a);
+        System.out.println("b = " + b);
+        System.out.println("c = " + c);
+    }
+}
